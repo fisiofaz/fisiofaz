@@ -1,29 +1,76 @@
- ### Bem-vindo(a) ao perfil do Fábio André Zatta 😁
+# Olá! Eu sou Fábio Zatta 👋
 
-Me chamo, Fábio Andre Zatta, tenho 45, sou formado em Fisioterapia a 20 anos, e estudo Programação Web e Analise e Desenvolvimento de Sistema há dois anos e estou fazendo transição de carreira
+### Desenvolvedor Full Stack Júnior
 
-### Conecte-se comigo
- 
- <a href="https://www.instagram.com/fisiofaz8/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:fisiofaz8@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/fábio-zatta-bb2212177/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+Sou formado em Análise e Desenvolvimento de Sistemas e direciono meus estudos e projetos para o desenvolvimento de aplicações **Full Stack**, com foco em Java, Spring Boot, Node.js, React e TypeScript.
 
+Tenho experiência na construção de aplicações web, APIs REST, integração com bancos de dados relacionais, autenticação e desenvolvimento de interfaces responsivas.
 
-### Habilidades
-![HTML5](https://img.shields.io/badge/HTML-000?style=for-the-badge&logo=html5&logoColor=30A3DC)
-![CSS3](https://img.shields.io/badge/CSS3-000?style=for-the-badge&logo=css3&logoColor=E94D5F)
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript&logoColor=30A3DC)
-[![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git&logoColor=E94D5F)](https://git-scm.com/doc) 
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=30A3DC)](https://docs.github.com/)
+Minha trajetória profissional anterior na Fisioterapia contribuiu para desenvolver habilidades como resolução de problemas, organização, responsabilidade e trabalho em equipe — competências que também aplico na tecnologia.
 
-![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=fisiofaz&bg_color=000&border_color=30A3DC&title_color=E94D5F&text_color=FFF)
+## 🚀 Tecnologias e ferramentas
 
-### GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fisiofaz&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)
-![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=fisiofaz&layout=compact&bg_color=000&border_color=30A3DC&title_color=E94D5F&text_color=FFF)
+**Backend**
+- Java | Spring Boot
+- Node.js | Express
+- APIs REST
+- Prisma ORM
 
- 
-  ![Snake animation](https://github.com/fisiofaz/fisiofaz/blob/output/github-contribution-grid-snake.svg)
+**Frontend**
+- JavaScript | TypeScript
+- React | Next.js
+- HTML5 | CSS3
+- Tailwind CSS
 
-</div>
+**Banco de dados**
+- PostgreSQL
+- MySQL
 
+**Ferramentas e práticas**
+- Git | GitHub | Gitflow
+- Docker
+- GitHub Actions | CI/CD
+- Metodologias ágeis: Scrum e Kanban
+
+**Outros conhecimentos**
+- Salesforce
+- Ruby on Rails
+
+## 💻 Projetos em destaque
+
+### CleanStock — Gestão de Estoque
+Aplicação Full Stack para controle de estoque de materiais de limpeza, com dashboard, produtos, categorias, fornecedores, compras, movimentações e relatórios.
+
+Tecnologias: React, TypeScript, Node.js, Express, Prisma e PostgreSQL.
+
+- [Repositório](https://github.com/fisiofaz/CleanStock)
+- [Demonstração online](https://clean-stock-fawn.vercel.app/)
+
+### GTP — Gestão de Territórios e Publicações
+Projeto Full Stack desenvolvido com Java e Spring Boot no backend, React no frontend e PostgreSQL, com foco em organização e gestão de dados.
+
+- [Repositório](https://github.com/fisiofaz/GPT)
+
+### COLIH Gestão
+Sistema de gestão com interface web, dashboards e recursos para digitalização e organização de processos administrativos.
+
+Tecnologias: Next.js, React e Prisma.
+
+- [Repositório](https://github.com/fisiofaz/colih-gestao)
+
+## 🎓 Formação
+
+- Análise e Desenvolvimento de Sistemas — Estácio de Sá
+- Formação em Desenvolvimento Full Stack Java — +Prati / RECODE PRO IA
+- Formação em Administração Salesforce — Corporação Salesforce
+
+## 📫 Vamos nos conectar?
+
+- **E-mail:** dev.fabiozatta@gmail.com
+- **LinkedIn:** [Fábio Zatta](https://www.linkedin.com/in/fabiozatta-dweb/)
+- **Portfólio:** [Acessar portfólio](https://portfolio-fabio-zatta.vercel.app/)
+- **Trailblazer:** [Salesforce](https://www.salesforce.com/trailblazer/fabiozatta)
+
+---
+
+*Estou aberto a oportunidades como Desenvolvedor Full Stack Júnior e a novos desafios na área de tecnologia.*
