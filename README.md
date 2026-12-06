@@ -50,6 +50,7 @@ Tecnologias: React, TypeScript, Node.js, Express, Prisma e PostgreSQL.
 Projeto Full Stack desenvolvido com Java e Spring Boot no backend, React no frontend e PostgreSQL, com foco em organização e gestão de dados.
 
 - [Repositório](https://github.com/fisiofaz/GPT)
+- [Demonstração online](https://sitema-gpt.vercel.app/")
 
 ### COLIH Gestão
 Sistema de gestão com interface web, dashboards e recursos para digitalização e organização de processos administrativos.
@@ -57,6 +58,7 @@ Sistema de gestão com interface web, dashboards e recursos para digitalização
 Tecnologias: Next.js, React e Prisma.
 
 - [Repositório](https://github.com/fisiofaz/colih-gestao)
+- [Demonstração online](https://colih-gestao.vercel.app/)
 
 ## 🎓 Formação
 
